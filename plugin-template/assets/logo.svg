@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="df_ring" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="55%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="df_moon" x1="42" y1="36" x2="88" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+  <!-- 约 12% 安全留白，高对比外环飞轮轨道 -->
+  <circle cx="64" cy="64" r="46" stroke="url(#df_ring)" stroke-width="8" stroke-linecap="round" stroke-dasharray="62 14" />
+  <circle cx="64" cy="64" r="33" stroke="url(#df_ring)" stroke-width="3" stroke-opacity="0.45" />
+  <!-- 飞轮三个能量节点 -->
+  <circle cx="64" cy="18" r="6" fill="#6366F1" stroke="#FFFFFF" stroke-width="2" />
+  <circle cx="104" cy="87" r="6" fill="#06B6D4" stroke="#FFFFFF" stroke-width="2" />
+  <circle cx="24" cy="87" r="6" fill="#8B5CF6" stroke="#FFFFFF" stroke-width="2" />
+  <!-- 中心新月与灵感星芒 -->
+  <path d="M71 42C60.5 43.8 53 53 53 64C53 76.2 62.8 86 75 86C78.8 86 82.3 85 85.4 83.3C80.8 87.5 74.7 90 68 90C53.6 90 42 78.4 42 64C42 50.8 51.8 39.9 64.6 38.2C66.8 39.1 69 40.4 71 42Z" fill="url(#df_moon)" />
+  <path d="M78 44L80.4 49.6L86 52L80.4 54.4L78 60L75.6 54.4L70 52L75.6 49.6L78 44Z" fill="#FDE047" />
+</svg>

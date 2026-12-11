@@ -1,0 +1,16 @@
+{
+  "command": "node",
+  "args": [
+    "../../src/sidecar/hub.mjs"
+  ],
+  "env": {
+    "NODE_USE_ENV_PROXY": "0"
+  },
+  "restart_policy": "always",
+  "display_name": "梦境飞轮全局守护服务",
+  "description": "跨所有对话自动汇总细小改进碎片，并支持从任意面板视图一键启动后台独立做梦会话。",
+  "has_web_ui": false,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  }
+}

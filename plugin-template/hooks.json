@@ -1,0 +1,30 @@
+{
+  "dream-flywheel-hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./src/hooks/session-start.mjs",
+        "timeout": 5
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./src/hooks/post-tool-use.mjs",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./src/hooks/on-stop.mjs",
+        "timeout": 5
+      }
+    ]
+  }
+}

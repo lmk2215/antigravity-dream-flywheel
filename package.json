@@ -1,0 +1,18 @@
+{
+  "name": "dream-flywheel-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Antigravity Dream Flywheel (梦境飞轮) Knowledge Consolidation & Side Pane UI Plugin",
+  "scripts": {
+    "build": "node ./scripts/build.mjs",
+    "deploy": "node ./scripts/deploy.mjs",
+    "verify": "node ./scripts/verify.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "esbuild": "^0.28.2",
+    "zod": "^4.6.7"
+  }
+}

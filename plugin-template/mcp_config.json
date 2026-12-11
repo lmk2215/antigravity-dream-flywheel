@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "flywheel": {
+      "command": "node",
+      "args": ["./src/server/mcp-server.mjs"]
+    }
+  }
+}

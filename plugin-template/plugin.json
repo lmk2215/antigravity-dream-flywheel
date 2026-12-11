@@ -1,0 +1,14 @@
+{
+  "name": "dream-flywheel",
+  "displayName": "梦境飞轮",
+  "version": "1.0.0",
+  "description": "知识飞轮与后台做梦巩固插件：跨全机对话无感收集细小踩坑与改进点，定期做梦防膨胀提炼至专属「成果」页，详尽展示同步技能、落盘路径与五维影响评估，由用户手动确认合并并支持一键回滚。",
+  "logo": "assets/logo.svg",
+  "author": "lmk2215",
+  "repository": "https://github.com/lmk2215/antigravity-dream-flywheel",
+  "suggestedPrompts": [
+    "打开梦境飞轮侧边栏面板，查看待确认合并的技能提升成果",
+    "在后台执行一次梦境飞轮做梦消化，提炼近期收集的细小改进点",
+    "查看当前托管技能的体积健康度与源码母版目录映射状态"
+  ]
+}
